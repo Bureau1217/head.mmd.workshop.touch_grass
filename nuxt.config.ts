@@ -1,6 +1,6 @@
 const siteUrl = 'https://touch-grass.bureau1217.ch'
 const title = 'Touch_Grass'
-const description = 'A workshop for disobedient websites that sense, depend, react and change.'
+const description = 'A workshop given at HEAD – Genève by Bureau 1217.'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
